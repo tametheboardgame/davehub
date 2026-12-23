@@ -13,10 +13,10 @@
     {
       "id": "unicorn-valley",
       "repository": "tametheboardgame/unicorn-valley",
-      "commit": "c4703663aa1699f53900f4e5a584396392ea116e",
+      "commit": "a0a7e63ed0fc8367c6647616380433d8fbd824a0",
       "output": "games/unicorn-valley",
       "build": "vite-subpath",
-      "version": "main-ci-50867535738",
+      "version": "main-ci-51294358886",
       "catalogueId": "unicorn-valley"
     }
   ]
